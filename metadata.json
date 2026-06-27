@@ -1,0 +1,6 @@
+{
+  "name": "Zeta Capital",
+  "description": "An immersive intelligence terminal for Zeta Capital, tracking AI's transformative impact on global corporate finance, strategic verticals, and institutional partnerships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
