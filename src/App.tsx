@@ -63,7 +63,7 @@ export default function App() {
   };
 
   return (
-    <div className="bg-[#020612] min-h-screen text-slate-100 font-sans tech-grid wave-bg selection:bg-teal-500 selection:text-slate-900 pb-16">
+    <div className="bg-[#030914] min-h-screen text-slate-100 font-sans tech-grid wave-bg selection:bg-teal-500 selection:text-slate-900 pb-16">
       
       {/* GLOBAL SYSTEM STATUS BAR */}
       <div className="bg-[#050e1d] border-b border-slate-800 text-[10px] font-mono px-4 py-2 flex justify-between items-center z-50">

@@ -17,7 +17,6 @@ export default function CompanyVerticals() {
         "Strategic market defensive alignments against tech disruption",
         "Automated due diligence models and target sourcing loops"
       ],
-      methodology: "DCF & LBO combined with AI Efficiency Multipliers (AEM)",
       lead: "Shorya Veer Manhas"
     },
     {
@@ -32,7 +31,6 @@ export default function CompanyVerticals() {
         "Public market underpricing of highly automated business structures",
         "AI chip allocation constraints and capital expenditure (CapEx) metrics"
       ],
-      methodology: "Multilingual Sentiment Mining & Proprietary Factor Modeling",
       lead: "Akshat Rathi"
     },
     {
@@ -47,7 +45,6 @@ export default function CompanyVerticals() {
         "Dynamic capital budget modeling using predictive neural engines",
         "Sovereign corporate entities and distributed multi-jurisdiction setups"
       ],
-      methodology: "Stochastic Financial Simulation & Real-Option Valuation (ROV)",
       lead: "Omar Jlaiel"
     }
   ];
@@ -146,12 +143,9 @@ export default function CompanyVerticals() {
             </div>
           </div>
 
-          <div className="mt-8 pt-6 border-t border-slate-800/80 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
+          <div className="mt-8 pt-6 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono">
+            <span className="text-slate-500">Institutional Track</span>
             <div className="flex items-center gap-2">
-              <span className="text-slate-500">Methodology:</span>
-              <span className="text-teal-400 font-semibold">{verticals[activeVertical].methodology}</span>
-            </div>
-            <div className="flex items-center gap-2 md:justify-end">
               <span className="text-slate-500">Vertical Lead:</span>
               <span className="text-slate-200 font-semibold">{verticals[activeVertical].lead}</span>
             </div>
